@@ -1,0 +1,76 @@
+{% extends 'service_provider/header.html' %}
+{% block researchblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#000000;}
+			.container-fluid {padding:50px;}
+			.container{padding:50px;   }
+			#title{font-family:'Times New Roman', Times, serif;
+}
+			.text-uppercase{
+			font-family:'Times New Roman', Times, serif;
+
+			}
+
+		.style1 {
+	color: #FF0000;
+	font-weight: bold;
+}
+.style7 {color: #FFFF00}
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-5">
+
+
+
+ 					<form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset style="border-radius: 12px;">
+                            <p align="center" class="text-uppercase pull-center style1">View Railway Accident Prediction Type Ratio Details</p>
+                            <hr>
+                            <div>
+                               <table border="2" align="center" style="border-radius:12px; padding:10px;">
+                      <tr><td ><div align="center"><span class="style10 style7">Railway Accident Type</span></div></td>
+                          <td ><div align="center"><span class="style10 style7">Ratio</span></div></td>
+                      </tr>
+                            {% for object in objs %}
+                      <tr>
+                                        <td  style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.names}}</div></td>
+                                        <td style="font-family:monospace; font-size:19px; "><div align="center" class="style9"><span class="style7">{{object.ratio}}</span></div></td>
+                                 </tr>
+
+                                        {% endfor %}
+                      </table>
+
+
+
+                            </div>
+
+
+
+
+						</fieldset>
+					</form>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+    <tr>

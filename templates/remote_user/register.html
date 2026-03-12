@@ -1,0 +1,184 @@
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+	<title>Register Your Details</title>
+
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	    <style type="text/css">
+<!--
+.style1 {
+	color: #FF0000;
+	font-weight: bold;
+}
+-->
+        </style>
+	    <head>
+
+
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+    background: url("{% static 'bg3.jpg' %}") no-repeat center center fixed;
+    background-size: cover;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; 
+    z-index: -1;
+}
+
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;   }
+			#title{font-family: sans-serif;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+        .style1{color: #00ffff;
+          text-align: center;
+        
+        }
+        .style2 {color: #4a9b90}
+        .style3 {color: #53619c}
+        
+        #input{
+  
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  padding: 5px;
+  transition: border-color 0.3s;
+  font-style: italic;
+}
+
+#input:focus {
+  border-color: #66afe9;
+  box-shadow: 0 0 2px rgba(102, 175, 233, 0.5);
+}
+        </style>
+	</head>
+	<body>
+	<div class="container-fluid">
+		<div>
+			<h2 class=" style1" id="title">Unsupervised Machine Learning for Managing Safety Accidents in Railway Stations
+
+</h2>
+			 <p class="text-center">
+				<span class="style1"><small id="passwordHelpInline" class="text-muted">Electricity, Classification, Outliers, Meter</small></span></p>
+			 <hr>
+			<div class="row">
+				<div class="col-md-5">
+ 					<form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset>
+                            <p>{% load static %}
+				              <img src="{% static '/Register.jpg' %}" alt="My image" style="border-radius: 12px;"><br>
+					          <span class="style1 ">REGISTER YOUR DETAILS HERE !!!</span>      </p>
+                        <table width="825" border="0" align="center">
+                        <tr>
+                          <td width="184" ><span class="style19 style2"><strong>Enter Username </strong></span></td>
+                          <td width="199"><span class="form-group">
+                            <input id="input" type="text" name="username" id="username"  placeholder="User Name" required="required" />
+                          </span></td>
+                          <td width="256" ><span class="style22 style2"><strong>Enter Password </strong></span></td>
+                          <td width="168"><span class="form-group">
+                            <input id="input" type="password" name="password" id="password"  placeholder="Password" required="required" />
+                          </span></td>
+                        </tr>
+                        <tr>
+                          <td height="47" ><span class="style19 style2"><strong>Enter EMail Id </strong></span></td>
+                          <td><span class="form-group">
+                            <input id="input" type="email" name="email" id="email"  placeholder="Enter Email " required="required" />
+                          </span></td>
+                          <td ><span class="style22 style2"><strong>Enter Address </strong></span></td>
+                          <td><span class="form-group">
+                            <textarea id="input" name="address" placeholder="Enter Address "></textarea>
+                          </span></td>
+                        </tr>
+                        <tr>
+                          <td height="37" ><span class="style19 style2"><strong>Enter Gender </strong></span></td>
+                          <td><select name="gender" id="input">
+						  <option>----Select Gender ----</option>
+						  <option>Male</option>
+						  <option>Female</option>
+                          </select>                          </td>
+                          <td ><span class="style22 style2"><strong>Enter Mobile Number </strong></span></td>
+                          <td><span class="form-group">
+                            <input id="input" type="number" name="phoneno" id="phoneno"  placeholder="Enter Mobile Number" required="required" />
+                          </span></td>
+                        </tr>
+                        <tr>
+                          <td ><span class="style19 style2"><strong>Enter Country Name </strong></span></td>
+                          <td><span class="form-group">
+                            <input id="input" type="text" name="country" id="country"  placeholder="Enter Country Name" required="required" />
+                          </span></td>
+                          <td ><span class="style22 style2"><strong>Enter State Name </strong></span></td>
+                          <td><span class="form-group">
+                            <input id="input" type="text" name="state" id="state"  placeholder="Enter State Name" required="required" />
+                          </span></td>
+                        </tr>
+                        <tr>
+                          <td ><span class="style19 style2"><strong>Enter City Name </strong></span></td>
+                          <td><span class="form-group">
+                            <input id="input" type="text" name="city" id="city"  placeholder="Enter City Name" required="required" />
+                          </span></td>
+                          <td >&nbsp;</td>
+                          
+
+                          <td><input type="submit" style="border-radius: 12px;" class="btn btn-lg btn-primary" name="submit"  value="Register" /></td>
+                        </tr>
+                      </table>
+					  </fieldset>
+						<div><br>
+						  
+ 					</form>
+				</div>
+
+
+				<table border="0" align="center" >
+                                    <tr><td width="382" ><div align="center" class="style23"><span class="style2"><strong>Registered Status :</strong></span><span class="style7"></span> <span class="style8 style2">{{object}}</span></div></td>
+
+    </table>
+
+
+     <button align="center"><span class="active"><span class="style12 style10 style3 style5" style="border-radius: 12px;"><a href="{% url 'login' %}">Remote User </a></span></button>
+     
+
+
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+
+				<div class="col-md-5">				</div>
+			</div>
+		</div>
+
+	</div>
+	</body>
+
+
+</html>
