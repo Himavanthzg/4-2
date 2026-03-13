@@ -135,8 +135,8 @@ mysql -u root -p < database\railway_safety.sql
 ### 6. Run Migrations
 
 ```bash
-python manage.py makemigrations
-python manage.py migrate
+python main.py makemigrations
+python main.py migrate
 ```
 
 ### 7. Start the Development Server
